@@ -1,0 +1,112 @@
+[
+  {
+    "author": "kortix-ai",
+    "repoName": "suna",
+    "description": "Suna - Open Source Generalist AI Agent",
+    "language": "TypeScript",
+    "languageColor": "#3178c6",
+    "stars": 6535,
+    "starsToday": 735,
+    "forks": 0,
+    "url": "https://github.com/kortix-ai/suna"
+  },
+  {
+    "author": "x1xhlol",
+    "repoName": "v0-system-prompts",
+    "description": "FULL v0, Cursor, Manus, Same.dev, Lovable, Devin, Replit Agent, Windsurf Agent & VSCode Agent System Prompts",
+    "language": "Unknown",
+    "languageColor": "#cccccc",
+    "stars": 32785,
+    "starsToday": 10149,
+    "forks": 0,
+    "url": "https://github.com/x1xhlol/v0-system-prompts"
+  },
+  {
+    "author": "trimstray",
+    "repoName": "the-book-of-secret-knowledge",
+    "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+    "language": "Unknown",
+    "languageColor": "#cccccc",
+    "stars": 165830,
+    "starsToday": 10388,
+    "forks": 0,
+    "url": "https://github.com/trimstray/the-book-of-secret-knowledge"
+  },
+  {
+    "author": "codecrafters-io",
+    "repoName": "build-your-own-x",
+    "description": "Master programming by recreating your favorite technologies from scratch",
+    "language": "Markdown",
+    "languageColor": "#083fa1",
+    "stars": 374794,
+    "starsToday": 34898,
+    "forks": 0,
+    "url": "https://github.com/codecrafters-io/build-your-own-x"
+  },
+  {
+    "author": "dify",
+    "repoName": "dify",
+    "description": "Dify is an open-source LLM app development platform",
+    "language": "TypeScript",
+    "languageColor": "#3178c6",
+    "stars": 94283,
+    "starsToday": 14086,
+    "forks": 0,
+    "url": "https://github.com/langgenius/dify"
+  },
+  {
+    "author": "open-webui",
+    "repoName": "open-webui",
+    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API,...)",
+    "language": "JavaScript",
+    "languageColor": "#f1e05a",
+    "stars": 91441,
+    "starsToday": 11563,
+    "forks": 0,
+    "url": "https://github.com/open-webui/open-webui"
+  },
+  {
+    "author": "n8n-io",
+    "repoName": "n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities",
+    "language": "TypeScript",
+    "languageColor": "#3178c6",
+    "stars": 86220,
+    "starsToday": 23349,
+    "forks": 0,
+    "url": "https://github.com/n8n-io/n8n"
+  },
+  {
+    "author": "sindresorhus",
+    "repoName": "awesome",
+    "description": "Awesome lists about all kinds of interesting topics",
+    "language": "Unknown",
+    "languageColor": "#cccccc",
+    "stars": 0,
+    "starsToday": 0,
+    "forks": 0,
+    "url": "https://github.com/sindresorhus/awesome"
+  },
+  {
+    "author": "rasbt",
+    "repoName": "LLMs-from-scratch",
+    "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+    "language": "Python",
+    "languageColor": "#3572A5",
+    "stars": 0,
+    "starsToday": 0,
+    "forks": 0,
+    "url": "https://github.com/rasbt/LLMs-from-scratch"
+  },
+  {
+    "author": "Stirling-Tools",
+    "repoName": "Stirling-PDF",
+    "description": "Locally hosted web application that allows you to perform various operations on PDF files",
+    "language": "Java",
+    "languageColor": "#b07219",
+    "stars": 56727,
+    "starsToday": 4752,
+    "forks": 0,
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF"
+  }
+]
